@@ -1,0 +1,58 @@
+ .booking-steps { display: flex; align-items: center; flex-wrap: wrap; gap: .42rem 1.05rem; margin: 12px 0 17px; color: #61606b; font-size: .79rem; font-weight: 650; }
+.booking-steps li { display: flex; align-items: center; gap: .34rem; }
+.booking-steps li span { display: grid; place-items: center; width: 21px; height: 21px; background: #eeedf1; border-radius: 50%; font-size: .68rem; }
+.booking-steps li[aria-current="step"] { color: #a01831; }
+.booking-steps li[aria-current="step"] span { background: #f5d6dd; }
+.seat-workspace { display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, 273px); gap: 13px; align-items: start; }
+.seat-workspace > div { min-width: 0; }
+.seat-workspace .error { margin-bottom: .65rem; }
+.seat-summary { display: grid; gap: .8rem; }
+.seat-film { display: flex; align-items: center; gap: .65rem; }
+.seat-film img { width: 43px; height: 56px; object-fit: cover; border-radius: 5px; }
+.seat-film h2 { margin-bottom: .22rem; }
+.seat-venue strong { color: #29252e; }
+.seat-lines { display: grid; gap: .46rem; padding-block: .68rem; border-block: 1px solid var(--line); }
+.seat-lines > div, .seat-total { display: flex; justify-content: space-between; gap: .6rem; font-size: .82rem; }
+.seat-total strong { font-size: 1.12rem; }
+.seat-summary .primary { width: 100%; justify-content: space-between; }
+.seat-summary .demo-note { font-size: .72rem; }
+
+.theatre-picker { min-width: 0; padding: 9px; background: #18161e; border-radius: 13px; color: #f5f1f6; border: 1px solid #292632; }
+.theatre-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .45rem; padding: 0 0 9px; }
+.theatre-toolbar .outline { min-height: 33px; padding: .43rem .59rem; border-radius: 6px; font-size: .74rem; color: #f5edf1; border-color: #4b4352; background: #28232e; }
+.theatre-toolbar .outline:hover:not(:disabled) { background: #4b2635; border-color: #b76478; }
+.theatre-toolbar button[aria-pressed="true"] { color: #fff; background: #a92944; border-color: #b84762; }
+.motion-toggle, .compare-label { display: flex; align-items: center; gap: .36rem; font-size: .73rem; }
+.motion-toggle input { min-height: 0; width: .92rem; height: .92rem; accent-color: #be3956; }
+.compare-label select { min-height: 30px; padding: .28rem .4rem; font-size: .75rem; }
+.theatre-canvas, .seat-map { border: 1px solid #36303d; border-radius: 8px; background: #211b25; }
+.theatre-canvas { height: clamp(350px, 57vh, 650px); position: relative; overflow: hidden; }
+.scene-loading { margin: 1rem; }
+.theatre-picker .muted { color: #d4cbd9; }
+.theatre-footer { padding: 9px 0 0; min-height: 42px; }
+.seat-legend { display: flex; flex-wrap: wrap; gap: .38rem .75rem; color: #ded4e1; font-size: .73rem; }
+.seat-legend li { display: flex; align-items: center; gap: .29rem; }
+.seat-legend span { display: inline-block; width: .66rem; height: .66rem; border-radius: 3px; }
+.seat-map { overflow-x: auto; padding: 1.1rem .75rem; }
+.seat-grid { display: grid; gap: .38rem; min-width: max-content; }
+.screen-indicator { justify-self: center; width: min(78%, 520px); text-align: center; padding: .46rem; margin-bottom: .58rem; border-top: 2px solid #e67593; color: #f0b6c5; font-size: .67rem; text-transform: uppercase; letter-spacing: .15em; }
+.seat-row { display: flex; gap: .3rem; align-items: center; justify-content: center; }
+.seat-row > span { display: inline-grid; place-items: center; width: 1.25rem; color: #d1c7d4; font-size: .73rem; }
+.map-seat { padding: 0; width: 2rem; height: 2rem; border-radius: 5px; border: 1px solid #7f5666; font-size: .71rem; }
+.map-seat:not(:disabled):hover { border-color: #ffd6de; }
+.aisle-next { margin-right: .48rem; }
+.map-seat:disabled { opacity: 1; }
+[data-state="available"] { background: #663044; color: #fff3f7; }
+[data-state="selected"] { background: #fa9cb3; color: #351723; }
+[data-state="held"] { background: #855150; color: #fff5ef; }
+[data-state="booked"] { background: #383542; color: #cac2d1; }
+@media (max-width: 850px) {
+  .seat-workspace { grid-template-columns: minmax(0, 1fr); }
+  .theatre-canvas { height: clamp(340px, 57vh, 570px); }
+}
+@media (max-width: 620px) {
+  .theatre-picker { padding: 7px; }
+  .theatre-toolbar .outline { padding-inline: .49rem; }
+  .theatre-canvas { height: 380px; }
+  .map-seat { width: 1.85rem; height: 1.85rem; }
+}

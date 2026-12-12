@@ -1,0 +1,31 @@
+// Bengaluru entries 19–44 from the SBI Card / PVR INOX participating cinema list.
+export const directorySource = 'https://www.sbicard.com/en/personal/offer/pvr-inox-13oct26.page';
+
+export const directory = [
+  ['forum-koramangala', 'PVR Nexus Koramangala', 'Koramangala'],
+  ['soul-spirit', 'PVR Soul Space Spirit', 'Bellandur'],
+  ['orion-mall', 'PVR Orion Mall', 'Brigade Gateway'],
+  ['phoenix-marketcity', 'PVR Phoenix Marketcity', 'Mahadevapura'],
+  ['elements-mall', 'PVR Elements Mall', 'Nagavara'],
+  ['vr-bengaluru', 'PVR VR Bengaluru', 'Mahadevapura'],
+  ['vaishnavi-sapphire', 'PVR Vaishnavi Sapphire', 'Yeshwanthpur'],
+  ['vega-city', 'PVR Vega City', 'Bannerghatta Road'],
+  ['gt-world', 'PVR GT World Mall', 'Magadi Road'],
+  ['park-square', 'PVR Park Square', 'Whitefield'],
+  ['orion-uptown', 'PVR Orion Uptown', 'Old Madras Road'],
+  ['rex-walk', 'PVR Rex Walk', 'Brigade Road'],
+  ['bhartiya-city', 'PVR Bhartiya Mall', 'Kannuru'],
+  ['garuda-magrath', 'INOX Garuda Mall', 'Magrath Road'],
+  ['lido-mall', 'INOX Lido Mall', 'Ulsoor'],
+  ['garuda-swagath', 'INOX Garuda Swagath', 'Jayanagar'],
+  ['nexus-whitefield', 'INOX Nexus Whitefield', 'Whitefield'],
+  ['mantri-square', 'INOX Mantri Square', 'Malleshwaram'],
+  ['central-jp-nagar', 'INOX Central', 'JP Nagar'],
+  ['brookefield-mall', 'INOX Brookefield Mall', 'Brookefield'],
+  ['rmz-galleria', 'INOX RMZ Galleria', 'Yelahanka'],
+  ['garuda-yelahanka', 'INOX Garuda Mall', 'Yelahanka New Town'],
+  ['sbr-horizon', 'INOX SBR Horizon', 'Seegehalli'],
+  ['global-mall', 'PVR Global Mall', 'Nayandahalli'],
+  ['forum-kanakapura', 'PVR Forum South Bangalore', 'Konanakunte Cross'],
+  ['mall-of-asia', 'INOX Megaplex Mall of Asia', 'Byatarayanapura'],
+].map(([id, name, address]) => ({ id: 'directory-' + id, name, address }));
